@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+ArchivosPC/
+em_gallery/
+diagnostico/
+Informe de exactitud de diagnosticos/
+Mejores Combinaciones/
+*.json
